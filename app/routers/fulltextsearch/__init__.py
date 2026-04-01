@@ -1,0 +1,1 @@
+# Fulltextsearch router package
